@@ -1,0 +1,6 @@
+apple banana cherry
+dog cat elephant giraffe
+sun moon star
+red blue green yellow
+quick brown fox jumps over the lazy dog
+C++ Java Python
